@@ -1,0 +1,37 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-uc4-project-outputs",
+  "stac_version": "1.0.0",
+  "title": "Use Case 4 - Project Outputs",
+  "description": "Products computed by DEEPBLUEx2 for use case 4 (AOI4, AOI5 and AOI6), one sub-collection per product; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-extreme-analysis/collection.json",
+      "type": "application/json",
+      "title": "Extreme Analysis"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-risk-maps-uc4/collection.json",
+      "type": "application/json",
+      "title": "Risk Score - Risk Maps"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-uc4-daily-metrics/collection.json",
+      "type": "application/json",
+      "title": "Daily Metrics"
+    }
+  ]
+}

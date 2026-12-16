@@ -1,0 +1,296 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-uc1-daily-metrics",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 1 - Daily Fishing Metrics",
+  "description": "Fleet activity metrics for use case 1 (AOI1), as CSV tables with a chart of each. One item per day; the daily tables cover the 30 days before the item date. The tables have no coordinates, so each item uses the footprint of the vessel tracks they summarise.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "vessels",
+    "metrics",
+    "ais"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -10.02561,
+          61.57419,
+          47.97094,
+          81.53345
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-05-10T00:00:00Z",
+          "2026-07-06T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc1"
+    ],
+    "deepbluex2:aoi": [
+      "aoi1"
+    ]
+  },
+  "item_assets": {
+    "active_vessels": {
+      "title": "Active vessels per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "active_vessels_chart": {
+      "title": "Active vessels per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "fishing_vessels": {
+      "title": "Fishing vessels per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "fishing_vessels_chart": {
+      "title": "Fishing vessels per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "fishing_hours": {
+      "title": "Fishing hours per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "fishing_hours_chart": {
+      "title": "Fishing hours per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vessel_hours": {
+      "title": "Vessel hours per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vessel_hours_chart": {
+      "title": "Vessel hours per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "velocity_histogram": {
+      "title": "Relative velocity samples",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "velocity_histogram_chart": {
+      "title": "Relative velocity samples (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-09/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-09.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-10/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-10.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-12/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-12.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-13/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-13.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-14/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-14.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-15/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-15.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-16/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-16.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-17/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-17.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-18/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-18.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-19/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-19.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-20/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-20.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-21/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-21.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-22/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-22.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-23/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-23.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-24/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-24.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-25/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-25.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-26/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-26.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-27/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-27.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-28/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-28.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-29/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-29.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-30/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-30.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-01/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-01.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-02/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-02.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-03/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-03.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-04/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-04.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-05/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-05.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-06/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-07-06.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

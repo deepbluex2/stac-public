@@ -1,0 +1,100 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-uc3-fishing-trips",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 3 - Fishing Trips",
+  "description": "Vessel fishing trips for use case 3 (AOI3), as one shapefile of trip tracks (lines) with its ISO 19115 metadata. One item for 2023 to 2025. Each shapefile part is listed as its own asset.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "vessels",
+    "trips",
+    "ais"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -33.86713,
+          35.19665,
+          -22.00208,
+          39.66916
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2023-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc3"
+    ],
+    "deepbluex2:aoi": [
+      "aoi3"
+    ]
+  },
+  "item_assets": {
+    "lines": {
+      "title": "Trip tracks (lines)",
+      "type": "application/zip",
+      "roles": [
+        "data"
+      ]
+    },
+    "lines_metadata": {
+      "title": "ISO 19115 metadata",
+      "type": "application/xml",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc3_aoi3_fishing-trips_2023-01-01_2025-12-31/DEEPBLUEX2_uc3_aoi3_fishing-trips_2023-01-01_2025-12-31.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

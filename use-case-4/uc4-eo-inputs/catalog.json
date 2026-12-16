@@ -1,0 +1,43 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-uc4-eo-inputs",
+  "stac_version": "1.0.0",
+  "title": "Use Case 4 - EO Inputs",
+  "description": "Earth observation and model data used as inputs by DEEPBLUEx2 use case 4 (AOI4, AOI5 and AOI6), one sub-collection per parameter; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-tide/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Daily tide metrics"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-wind/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Wind (u10, v10)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-uc4-eo-data-hydro/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Currents (uo, vo)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-uc4-eo-data-wave/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Waves (VHM0, VTPK, VMDR)"
+    }
+  ]
+}

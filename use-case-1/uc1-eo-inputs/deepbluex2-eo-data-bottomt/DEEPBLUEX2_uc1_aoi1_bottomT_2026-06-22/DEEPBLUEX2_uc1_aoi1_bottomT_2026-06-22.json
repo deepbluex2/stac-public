@@ -1,0 +1,114 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc1_aoi1_bottomT_2026-06-22",
+  "collection": "deepbluex2-eo-data-bottomt",
+  "properties": {
+    "title": "EO Data - Sea floor potential temperature (bottomT) - aoi1 - 2026-06-22",
+    "datetime": "2026-06-22T00:00:00Z",
+    "start_datetime": "2026-06-22T00:00:00Z",
+    "end_datetime": "2026-06-22T23:59:59Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1",
+    "deepbluex2:variable": "bottomT"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Sea floor potential temperature",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-eo-data-bottomt/DEEPBLUEX2_uc1_aoi1_bottomT_2026-06-22/DEEPBLUEX2_uc1_aoi1_bottomT_2026-06-22.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        133,
+        449
+      ],
+      "proj:transform": [
+        0.0800000000000125,
+        0.0,
+        8.040000000029394,
+        0.0,
+        -0.0625,
+        80.03125
+      ],
+      "raster:bands": [
+        {
+          "unit": "degC",
+          "data_type": "float32",
+          "nodata": -9999.0,
+          "statistics": {
+            "minimum": -1.6030560731887817,
+            "maximum": 6.5665812492370605,
+            "mean": 1.61242892824493,
+            "stddev": 1.9097758532489495
+          }
+        }
+      ]
+    },
+    "preview": {
+      "title": "Sea floor potential temperature (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-eo-data-bottomt/DEEPBLUEX2_uc1_aoi1_bottomT_2026-06-22/DEEPBLUEX2_uc1_aoi1_bottomT_2026-06-22.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    8.04,
+    71.71875,
+    43.96,
+    80.03125
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          8.04,
+          71.71875
+        ],
+        [
+          43.96,
+          71.71875
+        ],
+        [
+          43.96,
+          80.03125
+        ],
+        [
+          8.04,
+          80.03125
+        ],
+        [
+          8.04,
+          71.71875
+        ]
+      ]
+    ]
+  }
+}

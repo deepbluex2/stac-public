@@ -1,0 +1,37 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-uc2-project-outputs",
+  "stac_version": "1.0.0",
+  "title": "Use Case 2 - Project Outputs",
+  "description": "Products computed by DEEPBLUEx2 for use case 2 (AOI2), one sub-collection per product; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-novelty/collection.json",
+      "type": "application/json",
+      "title": "Risk Score - Novelty"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-risk-maps-uc2/collection.json",
+      "type": "application/json",
+      "title": "Risk Score - Risk Maps"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-suitability/collection.json",
+      "type": "application/json",
+      "title": "Risk Score - Suitability"
+    }
+  ]
+}

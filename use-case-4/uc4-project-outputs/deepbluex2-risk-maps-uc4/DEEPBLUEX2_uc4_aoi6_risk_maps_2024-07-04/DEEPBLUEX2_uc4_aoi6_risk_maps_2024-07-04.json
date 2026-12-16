@@ -1,0 +1,113 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc4_aoi6_risk_maps_2024-07-04",
+  "collection": "deepbluex2-risk-maps-uc4",
+  "properties": {
+    "title": "Risk Score - Risk Maps - aoi6 - 2024-07-04",
+    "datetime": "2024-07-04T00:00:00Z",
+    "start_datetime": "2024-07-04T00:00:00Z",
+    "end_datetime": "2024-07-04T23:59:59Z",
+    "deepbluex2:use_case": "uc4",
+    "deepbluex2:aoi": "aoi6",
+    "deepbluex2:variable": "risk"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Risk map",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-risk-maps-uc4/DEEPBLUEX2_uc4_aoi6_risk_maps_2024-07-04/DEEPBLUEX2_uc4_aoi6_2024-07-04.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        41,
+        55
+      ],
+      "proj:transform": [
+        0.04999995231628418,
+        0.0,
+        -5.5,
+        0.0,
+        -0.049999237060546875,
+        48.5
+      ],
+      "raster:bands": [
+        {
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 0.1911277174949646,
+            "mean": 0.01121361937566883,
+            "stddev": 0.029044312507681424
+          }
+        }
+      ]
+    },
+    "preview": {
+      "title": "Risk map (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-risk-maps-uc4/DEEPBLUEX2_uc4_aoi6_risk_maps_2024-07-04/DEEPBLUEX2_uc4_aoi6_2024-07-04.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    -5.5,
+    46.450031,
+    -2.750003,
+    48.5
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -5.5,
+          46.450031
+        ],
+        [
+          -2.750003,
+          46.450031
+        ],
+        [
+          -2.750003,
+          48.5
+        ],
+        [
+          -5.5,
+          48.5
+        ],
+        [
+          -5.5,
+          46.450031
+        ]
+      ]
+    ]
+  }
+}

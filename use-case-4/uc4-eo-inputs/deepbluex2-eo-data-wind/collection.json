@@ -1,0 +1,121 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-eo-data-wind",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 4 - EO Data - Wind (u10, v10)",
+  "description": "Hourly 10 m wind from the ECMWF ERA5 reanalysis for the DEEPBLUEx2 areas of interest: eastward (u10) and northward (v10) wind component, 2016-2025. Grid: EPSG:4326, 0.25 degree. One item per AOI and period, with the NetCDF time series as the data asset; its variables and dimensions are listed in the item's cube:variables and cube:dimensions. No map preview.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "eo-data",
+    "atmosphere",
+    "wind",
+    "era5",
+    "u10",
+    "v10",
+    "netcdf"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Copernicus Climate Change Service (C3S) / ECMWF",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://cds.climate.copernicus.eu"
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -5.625,
+          46.375,
+          -1.375,
+          49.625
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2016-01-01T00:00:00Z",
+          "2025-12-31T23:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:variable": [
+      "u10",
+      "v10"
+    ],
+    "deepbluex2:use_case": [
+      "uc4"
+    ],
+    "deepbluex2:aoi": [
+      "aoi4",
+      "aoi5",
+      "aoi6"
+    ]
+  },
+  "item_assets": {
+    "data": {
+      "title": "10 m wind (NetCDF)",
+      "type": "application/x-netcdf",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi4_era5_wind/DEEPBLUEX2_uc4_aoi4_era5_wind.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi5_era_wind/DEEPBLUEX2_uc4_aoi5_era_wind.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi6_era5_wind/DEEPBLUEX2_uc4_aoi6_era5_wind.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

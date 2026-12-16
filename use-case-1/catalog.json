@@ -1,0 +1,31 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-use-case-1",
+  "stac_version": "1.0.0",
+  "title": "Use Case 1",
+  "description": "DEEPBLUEx2 use case 1 (AOI1). Groups the EO inputs and the project outputs of this use case; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./uc1-eo-inputs/catalog.json",
+      "type": "application/json",
+      "title": "Use Case 1 - EO Inputs"
+    },
+    {
+      "rel": "child",
+      "href": "./uc1-project-outputs/catalog.json",
+      "type": "application/json",
+      "title": "Use Case 1 - Project Outputs"
+    }
+  ]
+}

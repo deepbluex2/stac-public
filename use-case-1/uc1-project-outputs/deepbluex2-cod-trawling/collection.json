@@ -1,0 +1,227 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-cod-trawling",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 1 - Cod Trawling",
+  "description": "Detected cod trawling events for the DEEPBLUEx2 areas of interest, as one GeoJSON of polygons per AOI and day covering the 30 days before the item date. Each polygon carries its start and end time, duration, fishing type and success score.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "cod",
+    "trawling"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          9.384371,
+          69.04127,
+          47.97135,
+          81.537134
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-05-10T00:00:23Z",
+          "2026-07-06T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc1"
+    ],
+    "deepbluex2:aoi": [
+      "aoi1"
+    ]
+  },
+  "item_assets": {
+    "trawls": {
+      "title": "Cod trawling polygons",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-09_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-09_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-10_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-10_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-11_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-11_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-12_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-12_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-13_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-13_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-14_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-14_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-15_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-15_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-16_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-16_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-17_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-17_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-18_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-18_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-19_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-19_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-20_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-20_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-21_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-21_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-22_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-22_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-23_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-23_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-24_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-24_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-25_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-25_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-26_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-26_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-27_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-27_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-28_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-28_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-29_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-29_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-30_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-30_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-01_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-01_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-02_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-02_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-03_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-03_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-04_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-04_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-05_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-05_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-06_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-07-06_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

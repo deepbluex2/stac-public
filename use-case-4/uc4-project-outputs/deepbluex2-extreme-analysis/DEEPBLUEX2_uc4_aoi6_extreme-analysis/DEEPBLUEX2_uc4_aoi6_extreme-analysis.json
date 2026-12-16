@@ -1,0 +1,770 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc4_aoi6_extreme-analysis",
+  "collection": "deepbluex2-extreme-analysis",
+  "properties": {
+    "title": "Extreme Analysis - aoi6 - 2021-01-01 to 2025-12-31",
+    "datetime": null,
+    "start_datetime": "2021-01-01T00:00:00Z",
+    "end_datetime": "2025-12-31T00:00:00Z",
+    "deepbluex2:use_case": "uc4",
+    "deepbluex2:aoi": "aoi6",
+    "cube:dimensions": {
+      "x": {
+        "type": "spatial",
+        "axis": "x",
+        "extent": [
+          -5.525,
+          -2.77500000000001
+        ],
+        "step": 0.04999999999999982,
+        "reference_system": 4326
+      },
+      "y": {
+        "type": "spatial",
+        "axis": "y",
+        "extent": [
+          46.475,
+          48.524999999999885
+        ],
+        "step": 0.04999999999999716,
+        "reference_system": 4326
+      }
+    },
+    "cube:variables": {
+      "p_high_risk": {
+        "type": "data",
+        "dimensions": [
+          "y",
+          "x"
+        ]
+      },
+      "risk_p90": {
+        "type": "data",
+        "dimensions": [
+          "y",
+          "x"
+        ]
+      },
+      "risk_max": {
+        "type": "data",
+        "dimensions": [
+          "y",
+          "x"
+        ]
+      },
+      "p_high_risk_given_extreme_day": {
+        "type": "data",
+        "dimensions": [
+          "y",
+          "x"
+        ]
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "annual_extreme_summary": {
+      "title": "Annual extreme summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_annual_extreme_summary.csv",
+      "type": "text/csv"
+    },
+    "daily_extreme_indicators": {
+      "title": "Daily extreme indicators",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_daily_extreme_indicators.csv",
+      "type": "text/csv"
+    },
+    "evt_underwriting_summary": {
+      "title": "EVT underwriting summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_evt_underwriting_summary.csv",
+      "type": "text/csv"
+    },
+    "extreme_events_summary": {
+      "title": "Extreme events summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme_events_summary.csv",
+      "type": "text/csv"
+    },
+    "extreme_spatial_diagnostics": {
+      "title": "Extreme spatial diagnostics",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme_spatial_diagnostics.png",
+      "type": "image/png"
+    },
+    "extreme_spatial_products": {
+      "title": "Extreme spatial products (NetCDF)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme_spatial_products.nc",
+      "type": "application/x-netcdf"
+    },
+    "fishing_activity_daily_high_risk_only_2021": {
+      "title": "Fishing activity daily high risk only 2021",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_daily_high_risk_only_2021.png",
+      "type": "image/png"
+    },
+    "fishing_activity_daily_high_risk_only_2022": {
+      "title": "Fishing activity daily high risk only 2022",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_daily_high_risk_only_2022.png",
+      "type": "image/png"
+    },
+    "fishing_activity_daily_high_risk_only_2023": {
+      "title": "Fishing activity daily high risk only 2023",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_daily_high_risk_only_2023.png",
+      "type": "image/png"
+    },
+    "fishing_activity_daily_high_risk_only_2024": {
+      "title": "Fishing activity daily high risk only 2024",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_daily_high_risk_only_2024.png",
+      "type": "image/png"
+    },
+    "fishing_activity_daily_high_risk_only_2025": {
+      "title": "Fishing activity daily high risk only 2025",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_daily_high_risk_only_2025.png",
+      "type": "image/png"
+    },
+    "fishing_activity_histograms_vs_high_risk": {
+      "title": "Fishing activity histograms vs. high risk",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_histograms_vs_high_risk.png",
+      "type": "image/png"
+    },
+    "fishing_activity_vs_risk": {
+      "title": "Fishing activity vs. risk",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_vs_risk.png",
+      "type": "image/png"
+    },
+    "fishing_activity_vs_risk_scatter": {
+      "title": "Fishing activity vs. risk scatter",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_activity_vs_risk_scatter.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_01_means": {
+      "title": "Fishing by risk class January means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_01_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_01_totals": {
+      "title": "Fishing by risk class January totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_01_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_02_means": {
+      "title": "Fishing by risk class February means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_02_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_02_totals": {
+      "title": "Fishing by risk class February totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_02_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_03_means": {
+      "title": "Fishing by risk class March means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_03_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_03_totals": {
+      "title": "Fishing by risk class March totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_03_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_04_means": {
+      "title": "Fishing by risk class April means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_04_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_04_totals": {
+      "title": "Fishing by risk class April totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_04_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_05_means": {
+      "title": "Fishing by risk class May means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_05_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_05_totals": {
+      "title": "Fishing by risk class May totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_05_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_06_means": {
+      "title": "Fishing by risk class June means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_06_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_06_totals": {
+      "title": "Fishing by risk class June totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_06_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_07_means": {
+      "title": "Fishing by risk class July means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_07_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_07_totals": {
+      "title": "Fishing by risk class July totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_07_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_08_means": {
+      "title": "Fishing by risk class August means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_08_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_08_totals": {
+      "title": "Fishing by risk class August totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_08_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_09_means": {
+      "title": "Fishing by risk class September means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_09_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_09_totals": {
+      "title": "Fishing by risk class September totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_09_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_10_means": {
+      "title": "Fishing by risk class October means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_10_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_10_totals": {
+      "title": "Fishing by risk class October totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_10_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_11_means": {
+      "title": "Fishing by risk class November means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_11_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_11_totals": {
+      "title": "Fishing by risk class November totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_11_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_12_means": {
+      "title": "Fishing by risk class December means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_12_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_12_totals": {
+      "title": "Fishing by risk class December totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_12_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_5years": {
+      "title": "Fishing by risk class 5 years",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_5years.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_5years_totals": {
+      "title": "Fishing by risk class 5 years totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_5years_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily": {
+      "title": "Fishing by risk class daily",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_2021": {
+      "title": "Fishing by risk class daily 2021",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_2021.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_2022": {
+      "title": "Fishing by risk class daily 2022",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_2022.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_2023": {
+      "title": "Fishing by risk class daily 2023",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_2023.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_2024": {
+      "title": "Fishing by risk class daily 2024",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_2024.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_2025": {
+      "title": "Fishing by risk class daily 2025",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_2025.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_daily_high_risk_only": {
+      "title": "Fishing by risk class daily high risk only",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_daily_high_risk_only.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_monthly": {
+      "title": "Fishing by risk class monthly",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_monthly.csv",
+      "type": "text/csv"
+    },
+    "fishing_by_risk_class_months": {
+      "title": "Fishing by risk class months",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_months.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_months_means": {
+      "title": "Fishing by risk class months means",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_months_means.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_months_totals": {
+      "title": "Fishing by risk class months totals",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_months_totals.png",
+      "type": "image/png"
+    },
+    "fishing_by_risk_class_summary": {
+      "title": "Fishing by risk class summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_summary.csv",
+      "type": "text/csv"
+    },
+    "fishing_by_risk_class_yearly": {
+      "title": "Fishing by risk class yearly",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_yearly.csv",
+      "type": "text/csv"
+    },
+    "fishing_by_risk_class_years": {
+      "title": "Fishing by risk class years",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_by_risk_class_years.png",
+      "type": "image/png"
+    },
+    "fishing_daily_activity_summary": {
+      "title": "Fishing daily activity summary",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_daily_activity_summary.png",
+      "type": "image/png"
+    },
+    "fishing_daily_presence_activity": {
+      "title": "Fishing daily presence activity",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_daily_presence_activity.png",
+      "type": "image/png"
+    },
+    "fishing_daily_summary": {
+      "title": "Fishing daily summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_daily_summary.csv",
+      "type": "text/csv"
+    },
+    "fishing_event_histograms": {
+      "title": "Fishing event histograms",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_event_histograms.png",
+      "type": "image/png"
+    },
+    "fishing_event_summary": {
+      "title": "Fishing event summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_event_summary.csv",
+      "type": "text/csv"
+    },
+    "fishing_histograms_high_risk_2021": {
+      "title": "Fishing histograms high risk 2021",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_histograms_high_risk_2021.png",
+      "type": "image/png"
+    },
+    "fishing_histograms_high_risk_2022": {
+      "title": "Fishing histograms high risk 2022",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_histograms_high_risk_2022.png",
+      "type": "image/png"
+    },
+    "fishing_histograms_high_risk_2023": {
+      "title": "Fishing histograms high risk 2023",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_histograms_high_risk_2023.png",
+      "type": "image/png"
+    },
+    "fishing_histograms_high_risk_2024": {
+      "title": "Fishing histograms high risk 2024",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_histograms_high_risk_2024.png",
+      "type": "image/png"
+    },
+    "fishing_histograms_high_risk_2025": {
+      "title": "Fishing histograms high risk 2025",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_histograms_high_risk_2025.png",
+      "type": "image/png"
+    },
+    "fishing_monthly_activity": {
+      "title": "Fishing monthly activity",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_monthly_activity.png",
+      "type": "image/png"
+    },
+    "fishing_monthly_summary": {
+      "title": "Fishing monthly summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_monthly_summary.csv",
+      "type": "text/csv"
+    },
+    "fishing_presence_daily_high_risk_only_2021": {
+      "title": "Fishing presence daily high risk only 2021",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_daily_high_risk_only_2021.png",
+      "type": "image/png"
+    },
+    "fishing_presence_daily_high_risk_only_2022": {
+      "title": "Fishing presence daily high risk only 2022",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_daily_high_risk_only_2022.png",
+      "type": "image/png"
+    },
+    "fishing_presence_daily_high_risk_only_2023": {
+      "title": "Fishing presence daily high risk only 2023",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_daily_high_risk_only_2023.png",
+      "type": "image/png"
+    },
+    "fishing_presence_daily_high_risk_only_2024": {
+      "title": "Fishing presence daily high risk only 2024",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_daily_high_risk_only_2024.png",
+      "type": "image/png"
+    },
+    "fishing_presence_daily_high_risk_only_2025": {
+      "title": "Fishing presence daily high risk only 2025",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_daily_high_risk_only_2025.png",
+      "type": "image/png"
+    },
+    "fishing_presence_vs_risk": {
+      "title": "Fishing presence vs. risk",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_presence_vs_risk.png",
+      "type": "image/png"
+    },
+    "fishing_risk_monthly_patterns": {
+      "title": "Fishing risk monthly patterns",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_risk_monthly_patterns.png",
+      "type": "image/png"
+    },
+    "fishing_top_days": {
+      "title": "Fishing top days",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_top_days.png",
+      "type": "image/png"
+    },
+    "fishing_vs_high_risk_monthly_pattern": {
+      "title": "Fishing vs. high risk monthly pattern",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_vs_high_risk_monthly_pattern.csv",
+      "type": "text/csv"
+    },
+    "fishing_vs_high_risk_summary": {
+      "title": "Fishing vs. high risk summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_vs_high_risk_summary.csv",
+      "type": "text/csv"
+    },
+    "fishing_vs_risk_daily": {
+      "title": "Fishing vs. risk daily",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_vs_risk_daily.csv",
+      "type": "text/csv"
+    },
+    "fishing_vs_risk_histograms": {
+      "title": "Fishing vs. risk histograms",
+      "roles": [
+        "overview"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_fishing_vs_risk_histograms.png",
+      "type": "image/png"
+    },
+    "high_risk_periods_summary": {
+      "title": "High risk periods summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_high_risk_periods_summary.csv",
+      "type": "text/csv"
+    },
+    "monthly_extreme_summary": {
+      "title": "Monthly extreme summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_monthly_extreme_summary.csv",
+      "type": "text/csv"
+    },
+    "quarterly_extreme_summary": {
+      "title": "Quarterly extreme summary",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-extreme-analysis/DEEPBLUEX2_uc4_aoi6_extreme-analysis/DEEPBLUEX2_uc4_aoi6_quarterly_extreme_summary.csv",
+      "type": "text/csv"
+    }
+  },
+  "bbox": [
+    -5.525,
+    46.475,
+    -2.775,
+    48.525
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -5.525,
+          46.475
+        ],
+        [
+          -2.775,
+          46.475
+        ],
+        [
+          -2.775,
+          48.525
+        ],
+        [
+          -5.525,
+          48.525
+        ],
+        [
+          -5.525,
+          46.475
+        ]
+      ]
+    ]
+  }
+}

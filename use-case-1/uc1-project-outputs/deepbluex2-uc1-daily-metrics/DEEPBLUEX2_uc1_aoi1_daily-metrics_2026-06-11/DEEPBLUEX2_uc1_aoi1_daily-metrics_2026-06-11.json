@@ -1,0 +1,152 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11",
+  "collection": "deepbluex2-uc1-daily-metrics",
+  "properties": {
+    "title": "Daily Fishing Metrics - aoi1 - 2026-06-11",
+    "datetime": "2026-06-11T00:00:00Z",
+    "start_datetime": "2026-05-12T00:00:00Z",
+    "end_datetime": "2026-06-11T00:00:00Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "active_vessels": {
+      "title": "Active vessels per day",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_active-vessels_2026-06-11_1.csv",
+      "type": "text/csv"
+    },
+    "active_vessels_chart": {
+      "title": "Active vessels per day (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_active-vessels_2026-06-11_1.png",
+      "type": "image/png"
+    },
+    "fishing_hours": {
+      "title": "Fishing hours per day",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_fishing-hours_2026-06-11_1.csv",
+      "type": "text/csv"
+    },
+    "fishing_hours_chart": {
+      "title": "Fishing hours per day (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_fishing-hours_2026-06-11_1.png",
+      "type": "image/png"
+    },
+    "fishing_vessels": {
+      "title": "Fishing vessels per day",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_fishing-vessels_2026-06-11_1.csv",
+      "type": "text/csv"
+    },
+    "fishing_vessels_chart": {
+      "title": "Fishing vessels per day (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_fishing-vessels_2026-06-11_1.png",
+      "type": "image/png"
+    },
+    "velocity_histogram": {
+      "title": "Relative velocity samples",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_velocity-histogram_2026-06-11_1.csv",
+      "type": "text/csv"
+    },
+    "velocity_histogram_chart": {
+      "title": "Relative velocity samples (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_velocity-histogram_2026-06-11_1.png",
+      "type": "image/png"
+    },
+    "vessel_hours": {
+      "title": "Vessel hours per day",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_vessel-hours_2026-06-11_1.csv",
+      "type": "text/csv"
+    },
+    "vessel_hours_chart": {
+      "title": "Vessel hours per day (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-daily-metrics/DEEPBLUEX2_uc1_aoi1_daily-metrics_2026-06-11/DEEPBLUEX2_uc1_aoi1_vessel-hours_2026-06-11_1.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    2.44596,
+    67.39451,
+    47.45309,
+    77.80021
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          2.44596,
+          67.39451
+        ],
+        [
+          47.45309,
+          67.39451
+        ],
+        [
+          47.45309,
+          77.80021
+        ],
+        [
+          2.44596,
+          77.80021
+        ],
+        [
+          2.44596,
+          67.39451
+        ]
+      ]
+    ]
+  }
+}

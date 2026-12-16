@@ -1,0 +1,264 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-eo-data-chl",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 1 - EO Data - Chlorophyll-a concentration (chl)",
+  "description": "Daily chlorophyll-a concentration (chl) grids over the DEEPBLUEx2 areas of interest. One item per AOI and day, with the GeoTIFF as the data asset and a PNG map rendering as preview. Grid: EPSG:4326, 0.08 x 0.0625 degree.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "eo-data",
+    "ocean",
+    "chl",
+    "chlorophyll",
+    "biogeochemistry"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Copernicus Marine Service (CMEMS)",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://marine.copernicus.eu"
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          8.04,
+          71.71875,
+          43.96,
+          80.03125
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-06-09T00:00:00Z",
+          "2026-07-06T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:variable": [
+      "chl"
+    ],
+    "deepbluex2:use_case": [
+      "uc1"
+    ],
+    "deepbluex2:aoi": [
+      "aoi1"
+    ],
+    "proj:epsg": [
+      4326
+    ]
+  },
+  "item_assets": {
+    "data": {
+      "title": "Chlorophyll-a concentration",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "raster:bands": [
+        {
+          "unit": "mg m-3"
+        }
+      ]
+    },
+    "preview": {
+      "title": "Chlorophyll-a concentration (map)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "related",
+      "href": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+      "type": "text/html",
+      "title": "Copernicus Marine Service Licence Agreement"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-09/DEEPBLUEX2_uc1_aoi1_chl_2026-06-09.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-10/DEEPBLUEX2_uc1_aoi1_chl_2026-06-10.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-11/DEEPBLUEX2_uc1_aoi1_chl_2026-06-11.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-12/DEEPBLUEX2_uc1_aoi1_chl_2026-06-12.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-13/DEEPBLUEX2_uc1_aoi1_chl_2026-06-13.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-14/DEEPBLUEX2_uc1_aoi1_chl_2026-06-14.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-15/DEEPBLUEX2_uc1_aoi1_chl_2026-06-15.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-16/DEEPBLUEX2_uc1_aoi1_chl_2026-06-16.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-17/DEEPBLUEX2_uc1_aoi1_chl_2026-06-17.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-18/DEEPBLUEX2_uc1_aoi1_chl_2026-06-18.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-19/DEEPBLUEX2_uc1_aoi1_chl_2026-06-19.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-20/DEEPBLUEX2_uc1_aoi1_chl_2026-06-20.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-21/DEEPBLUEX2_uc1_aoi1_chl_2026-06-21.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-22/DEEPBLUEX2_uc1_aoi1_chl_2026-06-22.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-23/DEEPBLUEX2_uc1_aoi1_chl_2026-06-23.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-24/DEEPBLUEX2_uc1_aoi1_chl_2026-06-24.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-25/DEEPBLUEX2_uc1_aoi1_chl_2026-06-25.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-26/DEEPBLUEX2_uc1_aoi1_chl_2026-06-26.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-27/DEEPBLUEX2_uc1_aoi1_chl_2026-06-27.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-28/DEEPBLUEX2_uc1_aoi1_chl_2026-06-28.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-29/DEEPBLUEX2_uc1_aoi1_chl_2026-06-29.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-06-30/DEEPBLUEX2_uc1_aoi1_chl_2026-06-30.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-01/DEEPBLUEX2_uc1_aoi1_chl_2026-07-01.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-02/DEEPBLUEX2_uc1_aoi1_chl_2026-07-02.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-03/DEEPBLUEX2_uc1_aoi1_chl_2026-07-03.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-04/DEEPBLUEX2_uc1_aoi1_chl_2026-07-04.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-05/DEEPBLUEX2_uc1_aoi1_chl_2026-07-05.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_chl_2026-07-06/DEEPBLUEX2_uc1_aoi1_chl_2026-07-06.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

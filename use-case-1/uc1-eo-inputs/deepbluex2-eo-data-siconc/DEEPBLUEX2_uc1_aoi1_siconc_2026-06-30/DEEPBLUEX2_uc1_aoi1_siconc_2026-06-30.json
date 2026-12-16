@@ -1,0 +1,114 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc1_aoi1_siconc_2026-06-30",
+  "collection": "deepbluex2-eo-data-siconc",
+  "properties": {
+    "title": "EO Data - Sea ice concentration (siconc) - aoi1 - 2026-06-30",
+    "datetime": "2026-06-30T00:00:00Z",
+    "start_datetime": "2026-06-30T00:00:00Z",
+    "end_datetime": "2026-06-30T23:59:59Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1",
+    "deepbluex2:variable": "siconc"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Sea ice concentration",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-eo-data-siconc/DEEPBLUEX2_uc1_aoi1_siconc_2026-06-30/DEEPBLUEX2_uc1_aoi1_siconc_2026-06-30.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        277,
+        1197
+      ],
+      "proj:transform": [
+        0.029999999999999995,
+        0.0,
+        8.039999999999978,
+        0.0,
+        -0.03000000000000001,
+        80.01
+      ],
+      "raster:bands": [
+        {
+          "unit": "1",
+          "data_type": "float32",
+          "nodata": -9999.0,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 0.8780354857444763,
+            "mean": 0.002393303732791677,
+            "stddev": 0.037220999995023055
+          }
+        }
+      ]
+    },
+    "preview": {
+      "title": "Sea ice concentration (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-eo-data-siconc/DEEPBLUEX2_uc1_aoi1_siconc_2026-06-30/DEEPBLUEX2_uc1_aoi1_siconc_2026-06-30.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    8.04,
+    71.7,
+    43.95,
+    80.01
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          8.04,
+          71.7
+        ],
+        [
+          43.95,
+          71.7
+        ],
+        [
+          43.95,
+          80.01
+        ],
+        [
+          8.04,
+          80.01
+        ],
+        [
+          8.04,
+          71.7
+        ]
+      ]
+    ]
+  }
+}

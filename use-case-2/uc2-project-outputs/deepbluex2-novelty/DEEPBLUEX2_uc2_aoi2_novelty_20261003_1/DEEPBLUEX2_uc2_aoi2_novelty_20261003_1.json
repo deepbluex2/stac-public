@@ -1,0 +1,113 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc2_aoi2_novelty_20261003_1",
+  "collection": "deepbluex2-novelty",
+  "properties": {
+    "title": "Risk Score - Novelty - aoi2 - 2026-10-03",
+    "datetime": "2026-10-03T00:00:00Z",
+    "start_datetime": "2026-10-03T00:00:00Z",
+    "end_datetime": "2026-10-03T23:59:59Z",
+    "deepbluex2:use_case": "uc2",
+    "deepbluex2:aoi": "aoi2",
+    "deepbluex2:variable": "novelty"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Novelty score",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-novelty/DEEPBLUEX2_uc2_aoi2_novelty_20261003_1/DEEPBLUEX2_uc2_aoi2_novelty_20261003_1.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        73,
+        126
+      ],
+      "proj:transform": [
+        0.0833333282470703,
+        0.0,
+        16.541667304992675,
+        0.0,
+        0.0833333068423801,
+        -35.62499871518877
+      ],
+      "raster:bands": [
+        {
+          "data_type": "float64",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.08529606974606764,
+            "stddev": 0.20486181379321278
+          }
+        }
+      ]
+    },
+    "preview": {
+      "title": "Novelty score (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-novelty/DEEPBLUEX2_uc2_aoi2_novelty_20261003_1/DEEPBLUEX2_uc2_aoi2_novelty_20261003_1.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    16.541667,
+    -35.624999,
+    27.041667,
+    -29.541667
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          16.541667,
+          -35.624999
+        ],
+        [
+          27.041667,
+          -35.624999
+        ],
+        [
+          27.041667,
+          -29.541667
+        ],
+        [
+          16.541667,
+          -29.541667
+        ],
+        [
+          16.541667,
+          -35.624999
+        ]
+      ]
+    ]
+  }
+}

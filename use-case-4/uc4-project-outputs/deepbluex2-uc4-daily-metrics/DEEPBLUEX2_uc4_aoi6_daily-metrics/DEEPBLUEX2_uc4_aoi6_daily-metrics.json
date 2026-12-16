@@ -1,0 +1,203 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "DEEPBLUEX2_uc4_aoi6_daily-metrics",
+  "collection": "deepbluex2-uc4-daily-metrics",
+  "properties": {
+    "title": "Daily Metrics - aoi6 - 2016-01-01 to 2025-12-31",
+    "datetime": null,
+    "start_datetime": "2016-01-01T00:00:00Z",
+    "end_datetime": "2025-12-31T00:00:00Z",
+    "deepbluex2:use_case": "uc4",
+    "deepbluex2:aoi": "aoi6"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "vmdr": {
+      "title": "Mean wave direction (VMDR) - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_analytical.csv",
+      "type": "text/csv"
+    },
+    "vmdr_chart": {
+      "title": "Mean wave direction (VMDR) - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_analytical.png",
+      "type": "image/png"
+    },
+    "vmdr_cos": {
+      "title": "Mean wave direction, cosine (VMDR) - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_cos_analytical.csv",
+      "type": "text/csv"
+    },
+    "vmdr_cos_chart": {
+      "title": "Mean wave direction, cosine (VMDR) - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_cos_analytical.png",
+      "type": "image/png"
+    },
+    "vmdr_sin": {
+      "title": "Mean wave direction, sine (VMDR) - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_sin_analytical.csv",
+      "type": "text/csv"
+    },
+    "vmdr_sin_chart": {
+      "title": "Mean wave direction, sine (VMDR) - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VMDR_sin_analytical.png",
+      "type": "image/png"
+    },
+    "current_speed": {
+      "title": "Current speed - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_current_speed_analytical.csv",
+      "type": "text/csv"
+    },
+    "current_speed_chart": {
+      "title": "Current speed - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_current_speed_analytical.png",
+      "type": "image/png"
+    },
+    "tide_range": {
+      "title": "Tidal range - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_tide_range_analytical.csv",
+      "type": "text/csv"
+    },
+    "tide_range_chart": {
+      "title": "Tidal range - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_tide_range_analytical.png",
+      "type": "image/png"
+    },
+    "vhm0": {
+      "title": "Significant wave height (VHM0) - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_vhmo_analytical.csv",
+      "type": "text/csv"
+    },
+    "vhm0_chart": {
+      "title": "Significant wave height (VHM0) - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VHM0_analytical.png",
+      "type": "image/png"
+    },
+    "vtpk": {
+      "title": "Peak wave period (VTPK) - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_vtpk_analytical.csv",
+      "type": "text/csv"
+    },
+    "vtpk_chart": {
+      "title": "Peak wave period (VTPK) - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_VTPK_analytical.png",
+      "type": "image/png"
+    },
+    "wind_speed": {
+      "title": "Wind speed - response curve",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_wind_speed_analytical.csv",
+      "type": "text/csv"
+    },
+    "wind_speed_chart": {
+      "title": "Wind speed - response curve (chart)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_wind_speed_analytical.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    -5.5,
+    46.450031,
+    -2.750003,
+    48.5
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -5.5,
+          46.450031
+        ],
+        [
+          -2.750003,
+          46.450031
+        ],
+        [
+          -2.750003,
+          48.5
+        ],
+        [
+          -5.5,
+          48.5
+        ],
+        [
+          -5.5,
+          46.450031
+        ]
+      ]
+    ]
+  }
+}

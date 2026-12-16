@@ -1,0 +1,492 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-risk-maps-uc2",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 2 - Risk Score - Risk Maps",
+  "description": "Daily risk score grids over the DEEPBLUEx2 areas of interest. One item per AOI and day, with the GeoTIFF as the data asset and a PNG map rendering as preview. Grid: EPSG:4326, 1/12 degree.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "risk-score",
+    "risk"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          16.541667,
+          -35.624999,
+          27.041667,
+          -29.541667
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-07-28T00:00:00Z",
+          "2026-10-13T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:variable": [
+      "risk"
+    ],
+    "deepbluex2:use_case": [
+      "uc2"
+    ],
+    "deepbluex2:aoi": [
+      "aoi2"
+    ],
+    "proj:epsg": [
+      4326
+    ]
+  },
+  "item_assets": {
+    "data": {
+      "title": "Risk score",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ]
+    },
+    "preview": {
+      "title": "Risk score (map)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260728_1/DEEPBLUEX2_uc2_aoi2_risk_20260728_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260729_1/DEEPBLUEX2_uc2_aoi2_risk_20260729_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260730_1/DEEPBLUEX2_uc2_aoi2_risk_20260730_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260731_1/DEEPBLUEX2_uc2_aoi2_risk_20260731_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260801_1/DEEPBLUEX2_uc2_aoi2_risk_20260801_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260802_1/DEEPBLUEX2_uc2_aoi2_risk_20260802_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260803_1/DEEPBLUEX2_uc2_aoi2_risk_20260803_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260804_1/DEEPBLUEX2_uc2_aoi2_risk_20260804_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260805_1/DEEPBLUEX2_uc2_aoi2_risk_20260805_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260806_1/DEEPBLUEX2_uc2_aoi2_risk_20260806_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260807_1/DEEPBLUEX2_uc2_aoi2_risk_20260807_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260808_1/DEEPBLUEX2_uc2_aoi2_risk_20260808_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260809_1/DEEPBLUEX2_uc2_aoi2_risk_20260809_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260810_1/DEEPBLUEX2_uc2_aoi2_risk_20260810_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260811_1/DEEPBLUEX2_uc2_aoi2_risk_20260811_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260812_1/DEEPBLUEX2_uc2_aoi2_risk_20260812_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260813_1/DEEPBLUEX2_uc2_aoi2_risk_20260813_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260814_1/DEEPBLUEX2_uc2_aoi2_risk_20260814_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260815_1/DEEPBLUEX2_uc2_aoi2_risk_20260815_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260816_1/DEEPBLUEX2_uc2_aoi2_risk_20260816_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260817_1/DEEPBLUEX2_uc2_aoi2_risk_20260817_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260818_1/DEEPBLUEX2_uc2_aoi2_risk_20260818_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260819_1/DEEPBLUEX2_uc2_aoi2_risk_20260819_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260820_1/DEEPBLUEX2_uc2_aoi2_risk_20260820_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260821_1/DEEPBLUEX2_uc2_aoi2_risk_20260821_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260822_1/DEEPBLUEX2_uc2_aoi2_risk_20260822_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260823_1/DEEPBLUEX2_uc2_aoi2_risk_20260823_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260824_1/DEEPBLUEX2_uc2_aoi2_risk_20260824_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260825_1/DEEPBLUEX2_uc2_aoi2_risk_20260825_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260826_1/DEEPBLUEX2_uc2_aoi2_risk_20260826_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260827_1/DEEPBLUEX2_uc2_aoi2_risk_20260827_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260828_1/DEEPBLUEX2_uc2_aoi2_risk_20260828_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260829_1/DEEPBLUEX2_uc2_aoi2_risk_20260829_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260830_1/DEEPBLUEX2_uc2_aoi2_risk_20260830_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260831_1/DEEPBLUEX2_uc2_aoi2_risk_20260831_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260901_1/DEEPBLUEX2_uc2_aoi2_risk_20260901_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260902_1/DEEPBLUEX2_uc2_aoi2_risk_20260902_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260903_1/DEEPBLUEX2_uc2_aoi2_risk_20260903_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260904_1/DEEPBLUEX2_uc2_aoi2_risk_20260904_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260905_1/DEEPBLUEX2_uc2_aoi2_risk_20260905_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260906_1/DEEPBLUEX2_uc2_aoi2_risk_20260906_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260907_1/DEEPBLUEX2_uc2_aoi2_risk_20260907_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260908_1/DEEPBLUEX2_uc2_aoi2_risk_20260908_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260909_1/DEEPBLUEX2_uc2_aoi2_risk_20260909_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260910_1/DEEPBLUEX2_uc2_aoi2_risk_20260910_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260911_1/DEEPBLUEX2_uc2_aoi2_risk_20260911_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260912_1/DEEPBLUEX2_uc2_aoi2_risk_20260912_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260913_1/DEEPBLUEX2_uc2_aoi2_risk_20260913_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260914_1/DEEPBLUEX2_uc2_aoi2_risk_20260914_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260915_1/DEEPBLUEX2_uc2_aoi2_risk_20260915_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260916_1/DEEPBLUEX2_uc2_aoi2_risk_20260916_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260917_1/DEEPBLUEX2_uc2_aoi2_risk_20260917_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260918_1/DEEPBLUEX2_uc2_aoi2_risk_20260918_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260919_1/DEEPBLUEX2_uc2_aoi2_risk_20260919_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260920_1/DEEPBLUEX2_uc2_aoi2_risk_20260920_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260921_1/DEEPBLUEX2_uc2_aoi2_risk_20260921_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260922_1/DEEPBLUEX2_uc2_aoi2_risk_20260922_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260923_1/DEEPBLUEX2_uc2_aoi2_risk_20260923_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260924_1/DEEPBLUEX2_uc2_aoi2_risk_20260924_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260925_1/DEEPBLUEX2_uc2_aoi2_risk_20260925_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260926_1/DEEPBLUEX2_uc2_aoi2_risk_20260926_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260927_1/DEEPBLUEX2_uc2_aoi2_risk_20260927_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260928_1/DEEPBLUEX2_uc2_aoi2_risk_20260928_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260929_1/DEEPBLUEX2_uc2_aoi2_risk_20260929_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20260930_1/DEEPBLUEX2_uc2_aoi2_risk_20260930_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261001_1/DEEPBLUEX2_uc2_aoi2_risk_20261001_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261002_1/DEEPBLUEX2_uc2_aoi2_risk_20261002_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261003_1/DEEPBLUEX2_uc2_aoi2_risk_20261003_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261004_1/DEEPBLUEX2_uc2_aoi2_risk_20261004_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261005_1/DEEPBLUEX2_uc2_aoi2_risk_20261005_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261006_1/DEEPBLUEX2_uc2_aoi2_risk_20261006_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261007_1/DEEPBLUEX2_uc2_aoi2_risk_20261007_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261008_1/DEEPBLUEX2_uc2_aoi2_risk_20261008_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261009_1/DEEPBLUEX2_uc2_aoi2_risk_20261009_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261010_1/DEEPBLUEX2_uc2_aoi2_risk_20261010_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261011_1/DEEPBLUEX2_uc2_aoi2_risk_20261011_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261012_1/DEEPBLUEX2_uc2_aoi2_risk_20261012_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_risk_20261013_1/DEEPBLUEX2_uc2_aoi2_risk_20261013_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

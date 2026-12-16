@@ -1,0 +1,139 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc4_aoi6_wave_data",
+  "collection": "deepbluex2-uc4-eo-data-wave",
+  "properties": {
+    "title": "EO Data - Waves (VHM0, VTPK, VMDR) - aoi6 - 2016-01-01 to 2025-12-31",
+    "datetime": null,
+    "start_datetime": "2016-01-01T00:00:00Z",
+    "end_datetime": "2025-12-31T00:00:00Z",
+    "deepbluex2:use_case": "uc4",
+    "deepbluex2:aoi": "aoi6",
+    "cube:dimensions": {
+      "x": {
+        "type": "spatial",
+        "axis": "x",
+        "extent": [
+          -5.50001048906283,
+          -2.8030436052517462
+        ],
+        "step": 0.030302998694506558,
+        "reference_system": 4326
+      },
+      "y": {
+        "type": "spatial",
+        "axis": "y",
+        "extent": [
+          46.49326207686443,
+          48.493333076944154
+        ],
+        "step": 0.013513993243781887,
+        "reference_system": 4326
+      },
+      "time": {
+        "type": "temporal",
+        "extent": [
+          "2016-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ],
+        "step": "PT3H"
+      }
+    },
+    "cube:variables": {
+      "VHM0": {
+        "type": "data",
+        "dimensions": [
+          "time",
+          "y",
+          "x"
+        ],
+        "description": "Spectral significant wave height (Hm0)",
+        "unit": "m"
+      },
+      "VTPK": {
+        "type": "data",
+        "dimensions": [
+          "time",
+          "y",
+          "x"
+        ],
+        "description": "Wave period at spectral peak / peak period (Tp)",
+        "unit": "s"
+      },
+      "VMDR": {
+        "type": "data",
+        "dimensions": [
+          "time",
+          "y",
+          "x"
+        ],
+        "description": "Mean wave direction from (Mdir)",
+        "unit": "degree"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Wave parameters (NetCDF)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc4-eo-data-wave/DEEPBLUEX2_uc4_aoi6_wave_data/DEEPBLUEX2_uc4_aoi6_wave_data.nc",
+      "type": "application/x-netcdf"
+    }
+  },
+  "bbox": [
+    -5.50001,
+    46.493262,
+    -2.803044,
+    48.493333
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -5.50001,
+          46.493262
+        ],
+        [
+          -2.803044,
+          46.493262
+        ],
+        [
+          -2.803044,
+          48.493333
+        ],
+        [
+          -5.50001,
+          48.493333
+        ],
+        [
+          -5.50001,
+          46.493262
+        ]
+      ]
+    ]
+  }
+}

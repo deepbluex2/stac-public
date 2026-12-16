@@ -1,0 +1,139 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc2_aoi2_hydro-data_20260728-20261013_1",
+  "collection": "deepbluex2-uc2-eo-data-hydro",
+  "properties": {
+    "title": "EO Data - Surface currents (uo, vo) - aoi2 - 2026-07-27 to 2026-10-13",
+    "datetime": null,
+    "start_datetime": "2026-07-27T10:00:00Z",
+    "end_datetime": "2026-10-13T00:00:00Z",
+    "deepbluex2:use_case": "uc2",
+    "deepbluex2:aoi": "aoi2",
+    "cube:dimensions": {
+      "x": {
+        "type": "spatial",
+        "axis": "x",
+        "extent": [
+          16.541666666666664,
+          27.041666666666664
+        ],
+        "step": 0.08333333333333334,
+        "reference_system": 4326
+      },
+      "y": {
+        "type": "spatial",
+        "axis": "y",
+        "extent": [
+          -35.62499999999999,
+          -29.541666666666664
+        ],
+        "step": 0.08333333333333329,
+        "reference_system": 4326
+      },
+      "time": {
+        "type": "temporal",
+        "extent": [
+          "2026-07-27T10:00:00Z",
+          "2026-10-13T00:00:00Z"
+        ],
+        "step": "PT1H"
+      },
+      "depth": {
+        "type": "spatial",
+        "axis": "z",
+        "values": [
+          0.49402499
+        ],
+        "unit": "m"
+      }
+    },
+    "cube:variables": {
+      "uo": {
+        "type": "data",
+        "dimensions": [
+          "time",
+          "depth",
+          "y",
+          "x"
+        ],
+        "description": "Eastward Eulerian velocity (Navier-Stokes current)",
+        "unit": "m s-1"
+      },
+      "vo": {
+        "type": "data",
+        "dimensions": [
+          "time",
+          "depth",
+          "y",
+          "x"
+        ],
+        "description": "Northward Eulerian velocity (Navier-Stokes current)",
+        "unit": "m s-1"
+      }
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "data": {
+      "title": "Surface currents (NetCDF)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc2-eo-data-hydro/DEEPBLUEX2_uc2_aoi2_hydro-data_20260728-20261013_1/DEEPBLUEX2_uc2_aoi2_hydro-data_20260728-20261013_1.nc",
+      "type": "application/x-netcdf"
+    }
+  },
+  "bbox": [
+    16.541667,
+    -35.625,
+    27.041667,
+    -29.541667
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          16.541667,
+          -35.625
+        ],
+        [
+          27.041667,
+          -35.625
+        ],
+        [
+          27.041667,
+          -29.541667
+        ],
+        [
+          16.541667,
+          -29.541667
+        ],
+        [
+          16.541667,
+          -35.625
+        ]
+      ]
+    ]
+  }
+}

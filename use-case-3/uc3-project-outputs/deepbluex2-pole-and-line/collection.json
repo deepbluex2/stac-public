@@ -1,0 +1,91 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-pole-and-line",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 3 - Pole and Line",
+  "description": "Detected pole-and-line fishing events for the DEEPBLUEx2 areas of interest, as one GeoJSON of polygons per AOI and period. Each polygon carries its start and end time, duration, fishing type and success score.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "pole-and-line"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -31.901409,
+          36.05669,
+          -22.91657,
+          39.66546
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2023-03-01T00:02:31Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc3"
+    ],
+    "deepbluex2:aoi": [
+      "aoi3"
+    ]
+  },
+  "item_assets": {
+    "events": {
+      "title": "Pole-and-line event polygons",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc3_aoi3_pole-and-line_20230101-20251231_1/DEEPBLUEX2_uc3_aoi3_pole-and-line_20230101-20251231_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

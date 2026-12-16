@@ -1,0 +1,76 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-11_1",
+  "collection": "deepbluex2-cod-trawling",
+  "properties": {
+    "title": "Cod Trawling - aoi1 - 2026-06-11",
+    "datetime": "2026-06-11T00:00:00Z",
+    "start_datetime": "2026-05-12T08:31:21Z",
+    "end_datetime": "2026-06-11T00:00:00Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1",
+    "deepbluex2:feature_count": 373
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "trawls": {
+      "title": "Cod trawling polygons",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-cod-trawling/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-11_1/DEEPBLUEX2_uc1_aoi1_trawling-cod_2026-06-11_1.geojson",
+      "type": "application/geo+json"
+    }
+  },
+  "bbox": [
+    11.204979,
+    70.156537,
+    47.441491,
+    77.80021
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          11.204979,
+          70.156537
+        ],
+        [
+          47.441491,
+          70.156537
+        ],
+        [
+          47.441491,
+          77.80021
+        ],
+        [
+          11.204979,
+          77.80021
+        ],
+        [
+          11.204979,
+          70.156537
+        ]
+      ]
+    ]
+  }
+}

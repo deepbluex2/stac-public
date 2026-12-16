@@ -1,0 +1,76 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "DEEPBLUEX2_uc3_aoi3_pole-and-line_20230101-20251231_1",
+  "collection": "deepbluex2-pole-and-line",
+  "properties": {
+    "title": "Pole and Line - aoi3 - 2023-03-01 to 2025-12-31",
+    "datetime": null,
+    "start_datetime": "2023-03-01T00:02:31Z",
+    "end_datetime": "2025-12-31T00:00:00Z",
+    "deepbluex2:use_case": "uc3",
+    "deepbluex2:aoi": "aoi3",
+    "deepbluex2:feature_count": 2216
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "events": {
+      "title": "Pole-and-line event polygons",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-pole-and-line/DEEPBLUEX2_uc3_aoi3_pole-and-line_20230101-20251231_1/DEEPBLUEX2_uc3_aoi3_pole-and-line_20230101-20251231_1.geojson",
+      "type": "application/geo+json"
+    }
+  },
+  "bbox": [
+    -31.901409,
+    36.05669,
+    -22.91657,
+    39.66546
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -31.901409,
+          36.05669
+        ],
+        [
+          -22.91657,
+          36.05669
+        ],
+        [
+          -22.91657,
+          39.66546
+        ],
+        [
+          -31.901409,
+          39.66546
+        ],
+        [
+          -31.901409,
+          36.05669
+        ]
+      ]
+    ]
+  }
+}

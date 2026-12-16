@@ -1,0 +1,161 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-uc3-daily-metrics",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 3 - Daily Fishing Metrics",
+  "description": "Fleet activity metrics for use case 3 (AOI3), as CSV tables with a chart of each. One item for 2023 to 2025. The tables have no coordinates, so the item uses the footprint of the vessel tracks they summarise.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "vessels",
+    "metrics",
+    "ais"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -33.86713,
+          35.19665,
+          -22.00208,
+          39.66916
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2023-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc3"
+    ],
+    "deepbluex2:aoi": [
+      "aoi3"
+    ]
+  },
+  "item_assets": {
+    "active_vessels": {
+      "title": "Active vessels per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "active_vessels_chart": {
+      "title": "Active vessels per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "fishing_vessels": {
+      "title": "Fishing vessels per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "fishing_vessels_chart": {
+      "title": "Fishing vessels per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "fishing_hours": {
+      "title": "Fishing hours per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "fishing_hours_chart": {
+      "title": "Fishing hours per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vessel_hours": {
+      "title": "Vessel hours per day",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vessel_hours_chart": {
+      "title": "Vessel hours per day (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "velocity_histogram": {
+      "title": "Relative velocity samples",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "velocity_histogram_chart": {
+      "title": "Relative velocity samples (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc3_aoi3_daily-metrics_2025-12-31/DEEPBLUEX2_uc3_aoi3_daily-metrics_2025-12-31.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

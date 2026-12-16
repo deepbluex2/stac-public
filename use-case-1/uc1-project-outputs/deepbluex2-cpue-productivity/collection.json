@@ -1,0 +1,292 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-cpue-productivity",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 1 - CPUE Productivity",
+  "description": "Daily catch-per-unit-effort (CPUE) productivity grids for the DEEPBLUEx2 areas of interest, with the wave height and sea ice grids used as model inputs. One item per AOI and day; all grids are EPSG:4326 at 0.1 degree and averaged over three days (T0, T+1, T+2). The CPUE GeoTIFF has three bands: final CPUE (band 1 = band 2 * exp(model 3 log residual)), the model 2 baseline, and the model 3 correction factor.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "cpue",
+    "fisheries",
+    "productivity",
+    "waves",
+    "sea ice"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          8.04,
+          71.707019,
+          43.94,
+          80.007019
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-06-09T00:00:00Z",
+          "2026-07-08T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc1"
+    ],
+    "deepbluex2:aoi": [
+      "aoi1"
+    ]
+  },
+  "item_assets": {
+    "cpue": {
+      "title": "CPUE productivity",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "raster:bands": [
+        {
+          "name": "cpue_final",
+          "unit": "kg/km"
+        },
+        {
+          "name": "model2_baseline",
+          "unit": "kg/km"
+        },
+        {
+          "name": "model3_correction_factor"
+        }
+      ]
+    },
+    "waves_vhm0": {
+      "title": "Significant wave height (3-day mean)",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "raster:bands": [
+        {
+          "unit": "m"
+        }
+      ]
+    },
+    "seaice_siconc": {
+      "title": "Sea ice concentration (3-day mean)",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "roles": [
+        "data"
+      ],
+      "raster:bands": [
+        {
+          "unit": "1"
+        }
+      ]
+    },
+    "cpue_preview": {
+      "title": "CPUE productivity (map)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "waves_vhm0_preview": {
+      "title": "Significant wave height (map)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "seaice_siconc_preview": {
+      "title": "Sea ice concentration (map)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-09_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-09_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-10_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-10_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-11_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-11_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-12_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-12_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-13_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-13_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-14_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-14_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-15_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-15_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-16_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-16_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-17_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-17_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-18_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-18_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-19_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-19_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-20_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-20_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-21_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-21_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-22_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-22_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-24_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-24_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-25_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-25_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-26_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-26_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-27_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-27_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-28_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-28_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-29_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-29_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-30_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-30_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-01_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-01_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-02_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-02_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-03_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-03_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-04_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-04_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-05_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-05_1.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-06_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-07-06_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-eo-data-tide",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 4 - EO Data - Daily tide metrics",
+  "description": "Daily tide metrics for the DEEPBLUEx2 areas of interest, 2016-2025: daily tidal range (tide_range), mean absolute and maximum absolute tide level (tide_mean_abs, tide_max_abs), in metres. Grid: EPSG:4326, about 0.11 x 0.067 degree. One item per AOI and period, with the NetCDF time series as the data asset; its variables and dimensions are listed in the item's cube:variables and cube:dimensions. No map preview.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "eo-data",
+    "ocean",
+    "tide",
+    "netcdf"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -5.500135,
+          46.500326,
+          -1.50017,
+          49.700484
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2016-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:variable": [
+      "tide_range",
+      "tide_mean_abs",
+      "tide_max_abs"
+    ],
+    "deepbluex2:use_case": [
+      "uc4"
+    ],
+    "deepbluex2:aoi": [
+      "aoi4",
+      "aoi5",
+      "aoi6"
+    ]
+  },
+  "item_assets": {
+    "data": {
+      "title": "Daily tide metrics (NetCDF)",
+      "type": "application/x-netcdf",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi4_daily_tide_metrics/DEEPBLUEX2_uc4_aoi4_daily_tide_metrics.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi5_daily_tide_metrics/DEEPBLUEX2_uc4_aoi5_daily_tide_metrics.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi6_daily_tide_metrics/DEEPBLUEX2_uc4_aoi6_daily_tide_metrics.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

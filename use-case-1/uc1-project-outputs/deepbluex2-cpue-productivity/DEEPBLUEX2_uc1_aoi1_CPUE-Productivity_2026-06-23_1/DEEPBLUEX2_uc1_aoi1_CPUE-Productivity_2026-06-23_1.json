@@ -1,0 +1,235 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1",
+  "collection": "deepbluex2-cpue-productivity",
+  "properties": {
+    "title": "CPUE Productivity - aoi1 - 2026-06-23",
+    "datetime": "2026-06-23T00:00:00Z",
+    "start_datetime": "2026-06-23T00:00:00Z",
+    "end_datetime": "2026-06-25T23:59:59Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1",
+    "deepbluex2:window": "3 days NRT average (T0 T+1 T+2)",
+    "deepbluex2:source_datasets": {
+      "bgc_ds": "cmems_mod_arc_bgc_anfc_ecosmo_P1D-m",
+      "physics_ds": "cmems_mod_arc_phy_anfc_6km_detided_P1D-m",
+      "seaice_ds": "cmems_mod_arc_phy_anfc_nextsim_hm",
+      "waves_ds": "dataset-wam-arctic-1hr3km-be"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "cpue": {
+      "title": "CPUE productivity",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        83,
+        359
+      ],
+      "proj:transform": [
+        0.1,
+        0.0,
+        8.04,
+        0.0,
+        -0.1,
+        80.0070193899269
+      ],
+      "raster:bands": [
+        {
+          "name": "cpue_final",
+          "unit": "kg/km",
+          "description": "cpue_final_kg_per_km",
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 28.139253616333008,
+            "maximum": 7012.3251953125,
+            "mean": 1709.987616494319,
+            "stddev": 1163.7201482588523
+          }
+        },
+        {
+          "name": "model2_baseline",
+          "unit": "kg/km",
+          "description": "model2_baseline_kg_per_km",
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 59.02134323120117,
+            "maximum": 6594.93359375,
+            "mean": 1613.8775692582662,
+            "stddev": 943.812661128731
+          }
+        },
+        {
+          "name": "model3_correction_factor",
+          "description": "model3_correction_factor",
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 0.3979432284832001,
+            "maximum": 2.176888942718506,
+            "mean": 1.0380522758282267,
+            "stddev": 0.2741690525787353
+          }
+        }
+      ]
+    },
+    "cpue_preview": {
+      "title": "CPUE productivity (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1.png",
+      "type": "image/png"
+    },
+    "waves_vhm0": {
+      "title": "Significant wave height (3-day mean)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/waves_VHM0_2026-06-23.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        83,
+        359
+      ],
+      "proj:transform": [
+        0.1,
+        0.0,
+        8.04,
+        0.0,
+        -0.1,
+        80.00701939
+      ],
+      "raster:bands": [
+        {
+          "unit": "m",
+          "description": "significant_wave_height_m",
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 0.026348572224378586,
+            "maximum": 1.6036264896392822,
+            "mean": 1.1081442180990406,
+            "stddev": 0.3408471584385211
+          }
+        }
+      ]
+    },
+    "waves_vhm0_preview": {
+      "title": "Significant wave height (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/waves_VHM0_2026-06-23.png",
+      "type": "image/png"
+    },
+    "seaice_siconc": {
+      "title": "Sea ice concentration (3-day mean)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/seaice_siconc_2026-06-23.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "proj:epsg": 4326,
+      "proj:shape": [
+        83,
+        359
+      ],
+      "proj:transform": [
+        0.1,
+        0.0,
+        8.04,
+        0.0,
+        -0.1,
+        80.00701939
+      ],
+      "raster:bands": [
+        {
+          "unit": "1",
+          "description": "sea_ice_concentration_fraction",
+          "data_type": "float32",
+          "nodata": "nan",
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 0.7975594401359558,
+            "mean": 0.008809544187323947,
+            "stddev": 0.06302325719148127
+          }
+        }
+      ]
+    },
+    "seaice_siconc_preview": {
+      "title": "Sea ice concentration (map)",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ],
+      "href": "../../../../data/deepbluex2-cpue-productivity/DEEPBLUEX2_uc1_aoi1_CPUE-Productivity_2026-06-23_1/seaice_siconc_2026-06-23.png",
+      "type": "image/png"
+    }
+  },
+  "bbox": [
+    8.04,
+    71.707019,
+    43.94,
+    80.007019
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          8.04,
+          71.707019
+        ],
+        [
+          43.94,
+          71.707019
+        ],
+        [
+          43.94,
+          80.007019
+        ],
+        [
+          8.04,
+          80.007019
+        ],
+        [
+          8.04,
+          71.707019
+        ]
+      ]
+    ]
+  }
+}

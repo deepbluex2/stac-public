@@ -1,0 +1,114 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-uc2-eo-data-hydro",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 2 - EO Data - Currents (uo, vo)",
+  "description": "Hourly mean merged surface currents (circulation, tides and waves) from CMEMS (MERCATOR GLO12, mfwamglo, FES2014) for use case 2 (AOI2): eastward (uo) and northward (vo) sea water velocity at 0.49 m depth. Grid: EPSG:4326, 1/12 degree. One item per AOI and period, with the NetCDF time series as the data asset; its variables and dimensions are listed in the item's cube:variables and cube:dimensions. No map preview.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/datacube/v2.2.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "eo-data",
+    "ocean",
+    "currents",
+    "uo",
+    "vo",
+    "netcdf"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "Copernicus Marine Service (CMEMS)",
+      "roles": [
+        "producer",
+        "licensor"
+      ],
+      "url": "https://marine.copernicus.eu"
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          16.541667,
+          -35.625,
+          27.041667,
+          -29.541667
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-07-27T10:00:00Z",
+          "2026-10-13T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:variable": [
+      "uo",
+      "vo"
+    ],
+    "deepbluex2:use_case": [
+      "uc2"
+    ],
+    "deepbluex2:aoi": [
+      "aoi2"
+    ]
+  },
+  "item_assets": {
+    "data": {
+      "title": "Surface currents (NetCDF)",
+      "type": "application/x-netcdf",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "related",
+      "href": "https://marine.copernicus.eu/user-corner/service-commitments-and-licence",
+      "type": "text/html",
+      "title": "Copernicus Marine Service Licence Agreement"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc2_aoi2_hydro-data_20260728-20261013_1/DEEPBLUEX2_uc2_aoi2_hydro-data_20260728-20261013_1.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

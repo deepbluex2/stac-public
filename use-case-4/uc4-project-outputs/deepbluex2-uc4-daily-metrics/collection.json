@@ -1,0 +1,218 @@
+{
+  "type": "Collection",
+  "id": "deepbluex2-uc4-daily-metrics",
+  "stac_version": "1.0.0",
+  "title": "DEEPBLUEx2 Use Case 4 - Daily Metrics",
+  "description": "Response curves for use case 4 (AOI4-AOI6): for each environmental variable (current speed, tidal range, wind speed, wave height, period and direction), a CSV table of 19 value bins with the risk response R(x) and the share of fishing presence (f_presence) and of available conditions (f_available) in each bin, in percent, plus a chart of the curve. The curves are computed from the daily 2016-2025 EO inputs. One item per AOI; the tables have no coordinates, so each item uses the AOI's risk-map grid as its footprint.",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "deepbluex2",
+    "fisheries",
+    "risk",
+    "response-curves",
+    "metrics"
+  ],
+  "providers": [
+    {
+      "name": "Indra Space",
+      "roles": [
+        "processor"
+      ]
+    },
+    {
+      "name": "ESA Project Results Repository",
+      "roles": [
+        "host"
+      ],
+      "url": "https://eoresults.esa.int"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -5.5,
+          46.450031,
+          -1.450002,
+          49.700001
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2016-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "summaries": {
+    "deepbluex2:use_case": [
+      "uc4"
+    ],
+    "deepbluex2:aoi": [
+      "aoi4",
+      "aoi5",
+      "aoi6"
+    ]
+  },
+  "item_assets": {
+    "current_speed": {
+      "title": "Current speed - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "current_speed_chart": {
+      "title": "Current speed - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "tide_range": {
+      "title": "Tidal range - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "tide_range_chart": {
+      "title": "Tidal range - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vhm0": {
+      "title": "Significant wave height (VHM0) - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vhm0_chart": {
+      "title": "Significant wave height (VHM0) - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vtpk": {
+      "title": "Peak wave period (VTPK) - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vtpk_chart": {
+      "title": "Peak wave period (VTPK) - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vmdr": {
+      "title": "Mean wave direction (VMDR) - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vmdr_chart": {
+      "title": "Mean wave direction (VMDR) - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vmdr_sin": {
+      "title": "Mean wave direction, sine (VMDR) - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vmdr_sin_chart": {
+      "title": "Mean wave direction, sine (VMDR) - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "vmdr_cos": {
+      "title": "Mean wave direction, cosine (VMDR) - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "vmdr_cos_chart": {
+      "title": "Mean wave direction, cosine (VMDR) - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    },
+    "wind_speed": {
+      "title": "Wind speed - response curve",
+      "type": "text/csv",
+      "roles": [
+        "data"
+      ]
+    },
+    "wind_speed_chart": {
+      "title": "Wind speed - response curve (chart)",
+      "type": "image/png",
+      "roles": [
+        "overview",
+        "thumbnail"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "type": "text/html",
+      "title": "Creative Commons Attribution 4.0 International"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi4_daily-metrics/DEEPBLUEX2_uc4_aoi4_daily-metrics.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi5_daily-metrics/DEEPBLUEX2_uc4_aoi5_daily-metrics.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./DEEPBLUEX2_uc4_aoi6_daily-metrics/DEEPBLUEX2_uc4_aoi6_daily-metrics.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

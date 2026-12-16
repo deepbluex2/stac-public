@@ -1,0 +1,49 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-uc1-eo-inputs",
+  "stac_version": "1.0.0",
+  "title": "Use Case 1 - EO Inputs",
+  "description": "Earth observation and model data used as inputs by DEEPBLUEx2 use case 1 (AOI1), one sub-collection per parameter; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-bottomt/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Sea floor potential temperature (bottomT)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-chl/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Chlorophyll-a concentration (chl)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-siconc/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Sea ice concentration (siconc)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-thetao/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Sea water potential temperature (thetao)"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-eo-data-vhm0/collection.json",
+      "type": "application/json",
+      "title": "EO Data - Significant wave height (VHM0)"
+    }
+  ]
+}

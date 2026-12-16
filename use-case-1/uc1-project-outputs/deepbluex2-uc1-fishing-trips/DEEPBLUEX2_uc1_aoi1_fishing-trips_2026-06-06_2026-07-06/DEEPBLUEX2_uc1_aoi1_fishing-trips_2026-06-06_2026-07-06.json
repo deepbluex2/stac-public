@@ -1,0 +1,83 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "DEEPBLUEX2_uc1_aoi1_fishing-trips_2026-06-06_2026-07-06",
+  "collection": "deepbluex2-uc1-fishing-trips",
+  "properties": {
+    "title": "Fishing Trips - aoi1 - 2026-06-06 to 2026-07-06",
+    "datetime": null,
+    "start_datetime": "2026-06-06T00:00:00Z",
+    "end_datetime": "2026-07-06T00:00:00Z",
+    "deepbluex2:use_case": "uc1",
+    "deepbluex2:aoi": "aoi1"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "lines": {
+      "title": "Trip tracks (lines)",
+      "roles": [
+        "data"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-fishing-trips/DEEPBLUEX2_uc1_aoi1_fishing-trips_2026-06-06_2026-07-06/DEEPBLUEX2_uc1_aoi1_fishing-trips-lines_2026-06-06_2026-07-06_1.zip",
+      "type": "application/zip"
+    },
+    "lines_metadata": {
+      "title": "ISO 19115 metadata",
+      "roles": [
+        "metadata"
+      ],
+      "href": "../../../../data/deepbluex2-uc1-fishing-trips/DEEPBLUEX2_uc1_aoi1_fishing-trips_2026-06-06_2026-07-06/DEEPBLUEX2_uc1_aoi1_fishing-trips-lines_2026-06-06_2026-07-06_1.xml",
+      "type": "application/xml"
+    }
+  },
+  "bbox": [
+    0.24166,
+    64.55526,
+    41.945,
+    78.025
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          0.24166,
+          64.55526
+        ],
+        [
+          41.945,
+          64.55526
+        ],
+        [
+          41.945,
+          78.025
+        ],
+        [
+          0.24166,
+          78.025
+        ],
+        [
+          0.24166,
+          64.55526
+        ]
+      ]
+    ]
+  }
+}

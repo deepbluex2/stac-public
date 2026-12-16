@@ -1,0 +1,43 @@
+{
+  "type": "Catalog",
+  "id": "deepbluex2-uc1-project-outputs",
+  "stac_version": "1.0.0",
+  "title": "Use Case 1 - Project Outputs",
+  "description": "Products computed by DEEPBLUEx2 for use case 1 (AOI1), one sub-collection per product; the items live in the sub-collections.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-cod-trawling/collection.json",
+      "type": "application/json",
+      "title": "Cod Trawling"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-cpue-productivity/collection.json",
+      "type": "application/json",
+      "title": "CPUE Productivity"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-uc1-daily-metrics/collection.json",
+      "type": "application/json",
+      "title": "Daily Fishing Metrics"
+    },
+    {
+      "rel": "child",
+      "href": "./deepbluex2-uc1-fishing-trips/collection.json",
+      "type": "application/json",
+      "title": "Fishing Trips"
+    }
+  ]
+}
